@@ -63,7 +63,7 @@ Sample size per dataset: up to 5,000 rows from 2019 onward.
 - `donor_type` → `cntrbr_type_desc`
 - `amount` → `org_amt`
 - `trans_id` → `trans_number`
-- Columns not used: filer_previous_id, election_type, county_desc, filing_abbrev, filing_desc, r_amend, filing_cat_desc, filing_sched_abbrev, filing_sched_desc, loan_lib_number, trans_mapping, org_date, cntrbn_type_desc, transfer_type_desc, receipt_type_desc, receipt_code_desc, purpose_code_desc, r_subcontractor, flng_ent_middle_name, flng_ent_add1, flng_ent_city, flng_ent_state, flng_ent_zip, flng_ent_country, payment_type_desc, pay_number, owed_amt, loan_other_desc, trans_explntn, r_itemized, r_liability, election_year_r, dist_off_cand_bal_prop
+- Columns not used: election_type, county_desc, filing_abbrev, filing_desc, r_amend, filing_cat_desc, filing_sched_abbrev, filing_sched_desc, loan_lib_number, trans_mapping, org_date, cntrbn_type_desc, transfer_type_desc, receipt_type_desc, receipt_code_desc, purpose_code_desc, r_subcontractor, flng_ent_middle_name, flng_ent_add1, flng_ent_city, flng_ent_state, flng_ent_zip, flng_ent_country, payment_type_desc, pay_number, owed_amt, loan_other_desc, trans_explntn, r_itemized, r_liability, election_year_r, dist_off_cand_bal_prop
 
 ### Lobbyist Bi-Monthly Reports, 2019 to present (COELIG) (`t9kf-dqbc`)
 - `form_id` → `form_submission_id`
@@ -93,25 +93,25 @@ Sample size per dataset: up to 5,000 rows from 2019 onward.
 - `stance` → `r_support_oppose`
 - `amount` → `org_amt`
 - `trans_id` → `trans_number`
-- Columns not used: filer_previous_id, election_type, county_desc, filing_abbrev, filing_desc, r_amend, filing_sched_abbrev, loan_lib_number, trans_mapping, sched_date, org_date, cntrbr_type_desc, cntrbn_type_desc, transfer_type_desc, receipt_type_desc, receipt_code_desc, purpose_code_desc, r_subcontractor, flng_ent_name, flng_ent_first_name, flng_ent_middle_name, flng_ent_last_name, flng_ent_add1, flng_ent_city, flng_ent_state, flng_ent_zip, flng_ent_country, payment_type_desc, pay_number, owed_amt, loan_other_desc, trans_explntn, r_itemized, r_liability, election_year_r, office_desc, district, dist_off_cand_bal_prop, treas_occupation, treas_employer
+- Columns not used: election_type, report_type, county_desc, filing_abbrev, filing_desc, r_amend, filing_sched_abbrev, loan_lib_number, trans_mapping, sched_date, org_date, cntrbr_type_desc, cntrbn_type_desc, transfer_type_desc, receipt_type_desc, receipt_code_desc, purpose_code_desc, r_subcontractor, flng_ent_name, flng_ent_first_name, flng_ent_middle_name, flng_ent_last_name, flng_ent_add1, flng_ent_city, flng_ent_state, flng_ent_zip, flng_ent_country, payment_type_desc, pay_number, owed_amt, loan_other_desc, trans_explntn, r_itemized, r_liability, election_year_r, office_desc, district, dist_off_cand_bal_prop, ie_cntrbr_occ, ie_cntrbr_emp
 
 ## City
 
 - Contribution donor types in sample: {'IND': 4907, 'PCOMP': 61, 'CAN': 14, 'EMPO': 10, 'PCOMZ': 5, 'FAM': 2, 'PCOMC': 1}
 - Non-individual share of contributions: 2%
 - Organization→candidate pairs at or above $2,500 in sample: 5% of 59
-- Lobbying clients that also appear as organization donors: 0% (2 of 495)
-- Lobbying rows mentioning legislation: 272; rows with a parsed bill ID: 297 (109% of mentions)
-- Council-member targets linked to a named official: 17% (5077 of 30715)
+- Lobbying clients that also appear as organization donors: 0% (1 of 661)
+- Lobbying rows mentioning legislation: 171; rows with a parsed bill ID: 176 (103% of mentions)
+- Council-member targets linked to a named official: 21% (2926 of 13811)
 - Organization donors found on the Doing Business list: 10%
 
 ## State
 
-- Bill-type lobbying rows parsed into bill IDs: 94% (1766 of 1883)
-- Self-described position on bill rows: {'': 1883}
+- Bill-type lobbying rows parsed into bill IDs: 94% (1791 of 1908)
+- Self-described position on bill rows: {'': 1908}
 - Party-lobbied rows naming a legislator or governor: 100%
-- Top government bodies lobbied: {'NYS Assembly': 2133, 'NYS Senate': 224, 'Assembly Committee': 140, '': 3}
-- Contribution donor types in sample: {'Individual': 4883, 'Partnership including LLPs': 53, 'Candidate Family Member': 23, 'Candidate/Candidate Spouse': 17, 'Unitemized': 13, '': 10, 'Political Committee': 1}
+- Top government bodies lobbied: {'NYS Assembly': 2136, 'NYS Senate': 221, 'Assembly Committee': 140, '': 3}
+- Contribution donor types in sample: {'Individual': 4880, 'Partnership including LLPs': 53, 'Candidate Family Member': 25, 'Candidate/Candidate Spouse': 18, 'Unitemized': 13, '': 10, 'Political Committee': 1}
 - Lobbying clients that also appear as donors: 0%
 - Contribution rows whose committee links to a lobbied official: 0%
 - Office column present: yes
